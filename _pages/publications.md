@@ -33,8 +33,7 @@ Nr. | Author(s) | Year | Chapter Title |  _Book Title_  | Editors  | Publisher |
 
 Nr.  | Author(s) | Year | Title | _Journal_ | DOI
 :-: | :--- | :-: | :--- | :--- | :---
-183 | Lützow, N., Hughes, K.E., Zimmermann, M., Korup, O., Bookhagen, B., Bdolach, G., Truffer, M., Clague, J.J., Geertsema, M, Higman, B., Kwoll, E., Veh, G. | 2026 | Rapid Delta Growth and Tsunami Disturbance in Lituya Bay, Alaska | *JGR Earth Surface* | [DOI](https://doi.org/10.1029/2025JF008927)
-182 | Viotto, S. **Bookhagen, B.** | 2026 | Rapid delta growth and tsunami disturbance in Lituya Bay, Alaska | *JGR Earth Surface* | [DOI](https://doi.org/10.1029/2025JF008927)
+182 | Lützow, N., Hughes, K.E., Zimmermann, M., Korup, O., Bookhagen, B., Bdolach, G., Truffer, M., Clague, J.J., Geertsema, M, Higman, B., Kwoll, E., Veh, G. | 2026 | Rapid Delta Growth and Tsunami Disturbance in Lituya Bay, Alaska | *JGR Earth Surface* | [DOI](https://doi.org/10.1029/2025JF008927)
 181 | Viotto, S. **Bookhagen, B.** | 2026 | Strategies for Mitigating the Impact of Ionospheric and Tropospheric Delay on Sentinel-1 Interferograms in Northwestern Argentina | *Earth and Space Sciences* | [DOI](https://doi.org/10.1029/2026EA005014)
 180 | Mueting, A., Charrier, L., **Bookhagen B.** | 2026 | Challenges in reconstructing seasonally driven landslide motion from optical satellite data: insights from the Del Medio catchment, NW Argentina | *Earth Surface Dynamics* | [DOI](https://doi.org/10.5194/esurf-14-781-2026, 2026)
 179 | Smith, T., **Bookhagen, B.** | 2026 |  Discharge deficits in the Central Himalaya linked to greening and warming | *scientific reports* | [DOI](https://doi.org/10.1038/s41598-026-68997-3)
